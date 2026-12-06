@@ -1,0 +1,14 @@
+{
+  "name": "discord-voice-neiro",
+  "version": "0.1.0",
+  "description": "Discord voice-channel bot that listens to one user, transcribes speech via a local speech bridge, and plays spoken AI replies.",
+  "main": "bot.js",
+  "scripts": { "start": "node bot.js" },
+  "license": "MIT",
+  "dependencies": {
+    "@discordjs/opus": "^0.10.0",
+    "@discordjs/voice": "^0.18.0",
+    "discord.js": "^14.16.0",
+    "ffmpeg-static": "^5.2.0"
+  }
+}
