@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.txt
+
+# Logs and runtime data
+*.log
+transcripts.jsonl
+
+# Recorded / generated audio
+*.wav
+*.mp3
+*.ogg
+nutter-*.wav
+greetings/
+fillers/
+say-queue/
+
+# Dependencies
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
