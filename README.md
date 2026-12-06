@@ -1,4 +1,4 @@
-# discord-voice-neiro
+# muse-discord-voice
 
 Discord のボイスチャンネル（VC）に入って、人の声を聞き取り、AI が考えた返事を音声で返すボットです。
 
